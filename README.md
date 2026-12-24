@@ -81,9 +81,9 @@ Our [Ethical Principles](ETHICAL-PRINCIPLES.md) establishes Salīre’s commitme
 
 Our [Declaration of Intent and Transparency](DECLARATION-OF-INTENT.md) establishes the principles governing research confidentiality, intellectual attribution, and eventual disclosure.
 
-**"Temporary Confidentiality does not mean Permanent Secrecy. Knowledge is not withheld to prevent understanding, but temporarily protected to preserve the integrity of discovery.”**
+The protection of ongoing research is a temporary measure intended to preserve intellectual integrity, originality, and proper attribution until completion and verification. 
 
-The protection of ongoing research is a temporary measure intended to preserve intellectual integrity, originality, and proper attribution until completion and verification.
+**"Temporary Confidentiality does not mean Permanent Secrecy. Knowledge is not withheld to prevent understanding, but temporarily protected to preserve the integrity of discovery.”**
 
 ---
 
