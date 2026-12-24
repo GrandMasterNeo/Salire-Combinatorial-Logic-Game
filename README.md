@@ -61,8 +61,6 @@ The predecessor commit history records:
 - [30 balanced-operation verification cases](https://github.com/GrandMasterNeo/Gauguin-Logic-Tests/commit/564a9894ca0ff804b02f8b25d23146f02fd762c8).
 - [Android build and smoke-test workflow](https://github.com/GrandMasterNeo/Gauguin-Logic-Tests/commit/d9644cf5d18d540545634446768819e6e56b51de).
 
-The recovered Salīre source carries forward checked cage arithmetic, the five canonical difficulty tiers, replay-verified deductions and a lunar loading animation. Expanded cage geometries remain an audit item.
-
 </details>
 
 ## Current Development Status
@@ -83,7 +81,7 @@ Our [Ethical Principles](ETHICAL-PRINCIPLES.md) establishes Salīre’s commitme
 
 Our [Declaration of Intent and Transparency](DECLARATION-OF-INTENT.md) establishes the principles governing research confidentiality, intellectual attribution, and eventual disclosure.
 
-**Temporary Confidentiality does not mean Permanent Secrecy. Knowledge is not withheld to prevent understanding, but temporarily protected to preserve the integrity of discovery.”**
+**"Temporary Confidentiality does not mean Permanent Secrecy. Knowledge is not withheld to prevent understanding, but temporarily protected to preserve the integrity of discovery.”**
 
 The protection of ongoing research is a temporary measure intended to preserve intellectual integrity, originality, and proper attribution until completion and verification.
 
